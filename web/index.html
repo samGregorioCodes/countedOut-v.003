@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Counted Out Football &ndash; Head-to-Head PPR Matchup</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#matchup">Skip to the matchup form</a>
+
+  <header class="masthead">
+    <div class="masthead-field" aria-hidden="true"></div>
+    <p class="logo"><span class="logo-a">Counted Out</span> <span class="logo-b">Football</span></p>
+    <p class="tagline">Head-to-head PPR matchups for the underdogs</p>
+  </header>
+
+  <nav class="tabs" aria-label="Page sections">
+    <ul>
+      <li><a class="tab active" href="#matchup" aria-current="page">Matchup</a></li>
+      <li><a class="tab" href="#team-one">Team One</a></li>
+      <li><a class="tab" href="#team-two">Team Two</a></li>
+      <li><a class="tab" href="#scoring">Scoring</a></li>
+      <li><a class="tab" href="#results">Final Score</a></li>
+      <li><a class="tab" href="https://www.espn.com/fantasy/football/story/_/page/FFPreseasonRank26main/fantasy-football-rankings-2026-draft-ppr" target="_blank" rel="noopener">ESPN Rankings<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+    </ul>
+  </nav>
+
+  <section class="ticker" aria-label="Counted Out legends">
+    <p class="ticker-label">Counted Out Legends</p>
+    <div class="ticker-window">
+      <div class="ticker-track">
+        <ul class="ticker-list"><li><span class="star" aria-hidden="true">&#9733;</span> Doug Flutie: too short? Record six CFL player-of-the-year awards</li><li><span class="star" aria-hidden="true">&#9733;</span> Vinny Testaverde: 35 picks in &rsquo;88, AFC title game in &rsquo;98</li><li><span class="star" aria-hidden="true">&#9733;</span> Vince Young: &ldquo;bad&rdquo; throwing motion, Rose Bowl legend</li><li><span class="star" aria-hidden="true">&#9733;</span> Darren Sproles: too small? 2,696 all-purpose yards</li><li><span class="star" aria-hidden="true">&#9733;</span> Cam Ward: zero stars to No. 1 overall</li></ul>
+        <ul class="ticker-list" aria-hidden="true"><li><span class="star" aria-hidden="true">&#9733;</span> Doug Flutie: too short? Record six CFL player-of-the-year awards</li><li><span class="star" aria-hidden="true">&#9733;</span> Vinny Testaverde: 35 picks in &rsquo;88, AFC title game in &rsquo;98</li><li><span class="star" aria-hidden="true">&#9733;</span> Vince Young: &ldquo;bad&rdquo; throwing motion, Rose Bowl legend</li><li><span class="star" aria-hidden="true">&#9733;</span> Darren Sproles: too small? 2,696 all-purpose yards</li><li><span class="star" aria-hidden="true">&#9733;</span> Cam Ward: zero stars to No. 1 overall</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+    <aside class="sidebar sidebar-left" aria-label="Help">
+      <section class="panel" aria-labelledby="how-heading">
+        <h2 class="panel-head" id="how-heading">How to Play</h2>
+        <ol class="panel-body steps">
+          <li>Enter both team names.</li>
+          <li>Enter each team's QB, RB, WR and TE.</li>
+          <li>Check the box for any player outside ESPN's preseason top 100.</li>
+          <li>Enter each player's stats for the week.</li>
+          <li>Press <strong>Calculate Matchup</strong>.</li>
+        </ol>
+      </section>
+      <section class="panel" aria-labelledby="links-heading">
+        <h2 class="panel-head" id="links-heading">Quick Links</h2>
+        <ul class="panel-body link-list">
+          <li><a href="https://www.espn.com/fantasy/football/story/_/page/FFPreseasonRank26main/fantasy-football-rankings-2026-draft-ppr" target="_blank" rel="noopener">ESPN preseason PPR rankings<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="#scoring">Scoring rules</a></li>
+          <li><a href="#team-one">Team One lineup</a></li>
+          <li><a href="#team-two">Team Two lineup</a></li>
+          <li><a href="#results">Final score</a></li>
+          <li><a href="#hall-of-fame">Counted Out Hall of Fame</a></li>
+        </ul>
+      </section>
+      <section class="panel panel-hof" id="hall-of-fame" aria-labelledby="hof-heading">
+        <h2 class="panel-head" id="hof-heading">Counted Out Hall of Fame</h2>
+        <ul class="panel-body legend-list">
+          <li class="legend-card">
+            <p class="legend-name"><span class="pos pos-qb">QB</span> Doug Flutie</p>
+            <p><strong>Counted out:</strong> 5-foot-10, and Boston College was his only Division I scholarship offer.</p>
+            <p><strong>Proved &rsquo;em wrong:</strong> 1984 Heisman, a record six CFL Most Outstanding Player awards, then a Pro Bowl with the Bills at 35.</p>
+          </li>
+          <li class="legend-card">
+            <p class="legend-name"><span class="pos pos-qb">QB</span> Vinny Testaverde</p>
+            <p><strong>Counted out:</strong> Threw 35 interceptions in his second NFL season.</p>
+            <p><strong>Proved &rsquo;em wrong:</strong> Led the 1998 Jets to the AFC Championship Game and played 21 NFL seasons.</p>
+          </li>
+          <li class="legend-card">
+            <p class="legend-name"><span class="pos pos-qb">QB</span> Vince Young</p>
+            <p><strong>Counted out:</strong> Critics said his side-arm throwing motion would never work.</p>
+            <p><strong>Proved &rsquo;em wrong:</strong> 467 total yards to beat USC in the 2006 Rose Bowl, then NFL Offensive Rookie of the Year.</p>
+          </li>
+          <li class="legend-card">
+            <p class="legend-name"><span class="pos pos-rb">RB</span> Darren Sproles</p>
+            <p><strong>Counted out:</strong> Too small to be an every-down NFL back, they said.</p>
+            <p><strong>Proved &rsquo;em wrong:</strong> Set the NFL single-season record with 2,696 all-purpose yards in 2011.</p>
+          </li>
+          <li class="legend-card">
+            <p class="legend-name"><span class="pos pos-qb">QB</span> Cam Ward</p>
+            <p><strong>Counted out:</strong> Zero-star recruit whose only scholarship offer came from FCS Incarnate Word.</p>
+            <p><strong>Proved &rsquo;em wrong:</strong> No. 1 overall pick in the 2025 NFL Draft.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="promo" aria-labelledby="promo-heading">
+        <h2 id="promo-heading" class="promo-head">Counted Out?</h2>
+        <p>Every player ranked outside ESPN's preseason top 100 scores <strong>+5 bonus points</strong>.</p>
+      </section>
+    </aside>
+
+    <main id="main">
+      <form id="matchup-form" autocomplete="off">
+      <section class="panel" id="matchup" aria-labelledby="matchup-heading">
+        <h2 class="panel-head" id="matchup-heading">This Week&rsquo;s Matchup</h2>
+        <div class="panel-body matchup-row">
+          <div class="field field-team">
+            <label for="t1-team-name">Enter Team One Name</label>
+            <input id="t1-team-name" name="t1-team-name" type="text" required
+                   pattern=".*\S.*" maxlength="40" title="Enter a team name">
+          </div>
+          <p class="versus" aria-hidden="true">vs.</p>
+          <div class="field field-team">
+            <label for="t2-team-name">Enter Team Two Name</label>
+            <input id="t2-team-name" name="t2-team-name" type="text" required
+                   pattern=".*\S.*" maxlength="40" title="Enter a team name">
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="team-one" aria-labelledby="team-one-heading">
+        <h2 class="panel-head" id="team-one-heading">Team One Lineup
+          <span class="panel-head-note">1 QB &middot; 1 RB &middot; 1 WR &middot; 1 TE</span></h2>
+        <div class="panel-body">
+          <fieldset class="player" data-team="t1" data-slot="qb" data-position="QB">
+            <legend><span class="pos pos-qb">QB</span><span class="visually-hidden"> (Team One)</span></legend>
+            <div class="row row-identity">
+              <div class="field field-name">
+                <label for="t1-qb-name">Enter your QB</label>
+                <input id="t1-qb-name" name="t1-qb-name" type="text" required autocomplete="off" pattern=".*\S.*" maxlength="60" title="Enter the player's name">
+              </div>
+              <div class="field field-check">
+                <input id="t1-qb-outside" name="t1-qb-outside" type="checkbox">
+                <label for="t1-qb-outside">Check if <span class="subject" data-subject-for="t1-qb" data-default="your QB">your QB</span> is outside ESPN&rsquo;s preseason top 100 (+5 bonus)</label>
+              </div>
+            </div>
+            <div class="row row-stats">
+              <div class="field field-stat">
+                <label for="t1-qb-passing">Enter <span class="subject" data-subject-for="t1-qb" data-default="your QB">your QB</span> passing yards</label>
+                <input id="t1-qb-passing" name="t1-qb-passing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-qb-rushing">Enter <span class="subject" data-subject-for="t1-qb" data-default="your QB">your QB</span> rushing yards</label>
+                <input id="t1-qb-rushing" name="t1-qb-rushing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-qb-touchdowns">Enter <span class="subject" data-subject-for="t1-qb" data-default="your QB">your QB</span> touchdowns</label>
+                <input id="t1-qb-touchdowns" name="t1-qb-touchdowns" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-qb-receptions">Enter <span class="subject" data-subject-for="t1-qb" data-default="your QB">your QB</span> receptions</label>
+                <input id="t1-qb-receptions" name="t1-qb-receptions" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="player" data-team="t1" data-slot="rb" data-position="RB">
+            <legend><span class="pos pos-rb">RB</span><span class="visually-hidden"> (Team One)</span></legend>
+            <div class="row row-identity">
+              <div class="field field-name">
+                <label for="t1-rb-name">Enter your RB</label>
+                <input id="t1-rb-name" name="t1-rb-name" type="text" required autocomplete="off" pattern=".*\S.*" maxlength="60" title="Enter the player's name">
+              </div>
+              <div class="field field-check">
+                <input id="t1-rb-outside" name="t1-rb-outside" type="checkbox">
+                <label for="t1-rb-outside">Check if <span class="subject" data-subject-for="t1-rb" data-default="your RB">your RB</span> is outside ESPN&rsquo;s preseason top 100 (+5 bonus)</label>
+              </div>
+            </div>
+            <div class="row row-stats">
+              <div class="field field-stat">
+                <label for="t1-rb-rushing">Enter <span class="subject" data-subject-for="t1-rb" data-default="your RB">your RB</span> rushing yards</label>
+                <input id="t1-rb-rushing" name="t1-rb-rushing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-rb-receiving">Enter <span class="subject" data-subject-for="t1-rb" data-default="your RB">your RB</span> receiving yards</label>
+                <input id="t1-rb-receiving" name="t1-rb-receiving" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-rb-touchdowns">Enter <span class="subject" data-subject-for="t1-rb" data-default="your RB">your RB</span> touchdowns</label>
+                <input id="t1-rb-touchdowns" name="t1-rb-touchdowns" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-rb-receptions">Enter <span class="subject" data-subject-for="t1-rb" data-default="your RB">your RB</span> receptions</label>
+                <input id="t1-rb-receptions" name="t1-rb-receptions" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="player" data-team="t1" data-slot="wr" data-position="WR">
+            <legend><span class="pos pos-wr">WR</span><span class="visually-hidden"> (Team One)</span></legend>
+            <div class="row row-identity">
+              <div class="field field-name">
+                <label for="t1-wr-name">Enter your WR</label>
+                <input id="t1-wr-name" name="t1-wr-name" type="text" required autocomplete="off" pattern=".*\S.*" maxlength="60" title="Enter the player's name">
+              </div>
+              <div class="field field-check">
+                <input id="t1-wr-outside" name="t1-wr-outside" type="checkbox">
+                <label for="t1-wr-outside">Check if <span class="subject" data-subject-for="t1-wr" data-default="your WR">your WR</span> is outside ESPN&rsquo;s preseason top 100 (+5 bonus)</label>
+              </div>
+            </div>
+            <div class="row row-stats">
+              <div class="field field-stat">
+                <label for="t1-wr-receiving">Enter <span class="subject" data-subject-for="t1-wr" data-default="your WR">your WR</span> receiving yards</label>
+                <input id="t1-wr-receiving" name="t1-wr-receiving" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-wr-rushing">Enter <span class="subject" data-subject-for="t1-wr" data-default="your WR">your WR</span> rushing yards</label>
+                <input id="t1-wr-rushing" name="t1-wr-rushing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-wr-touchdowns">Enter <span class="subject" data-subject-for="t1-wr" data-default="your WR">your WR</span> touchdowns</label>
+                <input id="t1-wr-touchdowns" name="t1-wr-touchdowns" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-wr-receptions">Enter <span class="subject" data-subject-for="t1-wr" data-default="your WR">your WR</span> receptions</label>
+                <input id="t1-wr-receptions" name="t1-wr-receptions" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="player" data-team="t1" data-slot="te" data-position="TE">
+            <legend><span class="pos pos-te">TE</span><span class="visually-hidden"> (Team One)</span></legend>
+            <div class="row row-identity">
+              <div class="field field-name">
+                <label for="t1-te-name">Enter your TE</label>
+                <input id="t1-te-name" name="t1-te-name" type="text" required autocomplete="off" pattern=".*\S.*" maxlength="60" title="Enter the player's name">
+              </div>
+              <div class="field field-check">
+                <input id="t1-te-outside" name="t1-te-outside" type="checkbox">
+                <label for="t1-te-outside">Check if <span class="subject" data-subject-for="t1-te" data-default="your TE">your TE</span> is outside ESPN&rsquo;s preseason top 100 (+5 bonus)</label>
+              </div>
+            </div>
+            <div class="row row-stats">
+              <div class="field field-stat">
+                <label for="t1-te-receiving">Enter <span class="subject" data-subject-for="t1-te" data-default="your TE">your TE</span> receiving yards</label>
+                <input id="t1-te-receiving" name="t1-te-receiving" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-te-rushing">Enter <span class="subject" data-subject-for="t1-te" data-default="your TE">your TE</span> rushing yards</label>
+                <input id="t1-te-rushing" name="t1-te-rushing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-te-touchdowns">Enter <span class="subject" data-subject-for="t1-te" data-default="your TE">your TE</span> touchdowns</label>
+                <input id="t1-te-touchdowns" name="t1-te-touchdowns" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t1-te-receptions">Enter <span class="subject" data-subject-for="t1-te" data-default="your TE">your TE</span> receptions</label>
+                <input id="t1-te-receptions" name="t1-te-receptions" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="panel" id="team-two" aria-labelledby="team-two-heading">
+        <h2 class="panel-head" id="team-two-heading">Team Two Lineup
+          <span class="panel-head-note">1 QB &middot; 1 RB &middot; 1 WR &middot; 1 TE</span></h2>
+        <div class="panel-body">
+          <fieldset class="player" data-team="t2" data-slot="qb" data-position="QB">
+            <legend><span class="pos pos-qb">QB</span><span class="visually-hidden"> (Team Two)</span></legend>
+            <div class="row row-identity">
+              <div class="field field-name">
+                <label for="t2-qb-name">Enter your QB</label>
+                <input id="t2-qb-name" name="t2-qb-name" type="text" required autocomplete="off" pattern=".*\S.*" maxlength="60" title="Enter the player's name">
+              </div>
+              <div class="field field-check">
+                <input id="t2-qb-outside" name="t2-qb-outside" type="checkbox">
+                <label for="t2-qb-outside">Check if <span class="subject" data-subject-for="t2-qb" data-default="your QB">your QB</span> is outside ESPN&rsquo;s preseason top 100 (+5 bonus)</label>
+              </div>
+            </div>
+            <div class="row row-stats">
+              <div class="field field-stat">
+                <label for="t2-qb-passing">Enter <span class="subject" data-subject-for="t2-qb" data-default="your QB">your QB</span> passing yards</label>
+                <input id="t2-qb-passing" name="t2-qb-passing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-qb-rushing">Enter <span class="subject" data-subject-for="t2-qb" data-default="your QB">your QB</span> rushing yards</label>
+                <input id="t2-qb-rushing" name="t2-qb-rushing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-qb-touchdowns">Enter <span class="subject" data-subject-for="t2-qb" data-default="your QB">your QB</span> touchdowns</label>
+                <input id="t2-qb-touchdowns" name="t2-qb-touchdowns" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-qb-receptions">Enter <span class="subject" data-subject-for="t2-qb" data-default="your QB">your QB</span> receptions</label>
+                <input id="t2-qb-receptions" name="t2-qb-receptions" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="player" data-team="t2" data-slot="rb" data-position="RB">
+            <legend><span class="pos pos-rb">RB</span><span class="visually-hidden"> (Team Two)</span></legend>
+            <div class="row row-identity">
+              <div class="field field-name">
+                <label for="t2-rb-name">Enter your RB</label>
+                <input id="t2-rb-name" name="t2-rb-name" type="text" required autocomplete="off" pattern=".*\S.*" maxlength="60" title="Enter the player's name">
+              </div>
+              <div class="field field-check">
+                <input id="t2-rb-outside" name="t2-rb-outside" type="checkbox">
+                <label for="t2-rb-outside">Check if <span class="subject" data-subject-for="t2-rb" data-default="your RB">your RB</span> is outside ESPN&rsquo;s preseason top 100 (+5 bonus)</label>
+              </div>
+            </div>
+            <div class="row row-stats">
+              <div class="field field-stat">
+                <label for="t2-rb-rushing">Enter <span class="subject" data-subject-for="t2-rb" data-default="your RB">your RB</span> rushing yards</label>
+                <input id="t2-rb-rushing" name="t2-rb-rushing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-rb-receiving">Enter <span class="subject" data-subject-for="t2-rb" data-default="your RB">your RB</span> receiving yards</label>
+                <input id="t2-rb-receiving" name="t2-rb-receiving" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-rb-touchdowns">Enter <span class="subject" data-subject-for="t2-rb" data-default="your RB">your RB</span> touchdowns</label>
+                <input id="t2-rb-touchdowns" name="t2-rb-touchdowns" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-rb-receptions">Enter <span class="subject" data-subject-for="t2-rb" data-default="your RB">your RB</span> receptions</label>
+                <input id="t2-rb-receptions" name="t2-rb-receptions" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="player" data-team="t2" data-slot="wr" data-position="WR">
+            <legend><span class="pos pos-wr">WR</span><span class="visually-hidden"> (Team Two)</span></legend>
+            <div class="row row-identity">
+              <div class="field field-name">
+                <label for="t2-wr-name">Enter your WR</label>
+                <input id="t2-wr-name" name="t2-wr-name" type="text" required autocomplete="off" pattern=".*\S.*" maxlength="60" title="Enter the player's name">
+              </div>
+              <div class="field field-check">
+                <input id="t2-wr-outside" name="t2-wr-outside" type="checkbox">
+                <label for="t2-wr-outside">Check if <span class="subject" data-subject-for="t2-wr" data-default="your WR">your WR</span> is outside ESPN&rsquo;s preseason top 100 (+5 bonus)</label>
+              </div>
+            </div>
+            <div class="row row-stats">
+              <div class="field field-stat">
+                <label for="t2-wr-receiving">Enter <span class="subject" data-subject-for="t2-wr" data-default="your WR">your WR</span> receiving yards</label>
+                <input id="t2-wr-receiving" name="t2-wr-receiving" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-wr-rushing">Enter <span class="subject" data-subject-for="t2-wr" data-default="your WR">your WR</span> rushing yards</label>
+                <input id="t2-wr-rushing" name="t2-wr-rushing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-wr-touchdowns">Enter <span class="subject" data-subject-for="t2-wr" data-default="your WR">your WR</span> touchdowns</label>
+                <input id="t2-wr-touchdowns" name="t2-wr-touchdowns" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-wr-receptions">Enter <span class="subject" data-subject-for="t2-wr" data-default="your WR">your WR</span> receptions</label>
+                <input id="t2-wr-receptions" name="t2-wr-receptions" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="player" data-team="t2" data-slot="te" data-position="TE">
+            <legend><span class="pos pos-te">TE</span><span class="visually-hidden"> (Team Two)</span></legend>
+            <div class="row row-identity">
+              <div class="field field-name">
+                <label for="t2-te-name">Enter your TE</label>
+                <input id="t2-te-name" name="t2-te-name" type="text" required autocomplete="off" pattern=".*\S.*" maxlength="60" title="Enter the player's name">
+              </div>
+              <div class="field field-check">
+                <input id="t2-te-outside" name="t2-te-outside" type="checkbox">
+                <label for="t2-te-outside">Check if <span class="subject" data-subject-for="t2-te" data-default="your TE">your TE</span> is outside ESPN&rsquo;s preseason top 100 (+5 bonus)</label>
+              </div>
+            </div>
+            <div class="row row-stats">
+              <div class="field field-stat">
+                <label for="t2-te-receiving">Enter <span class="subject" data-subject-for="t2-te" data-default="your TE">your TE</span> receiving yards</label>
+                <input id="t2-te-receiving" name="t2-te-receiving" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-te-rushing">Enter <span class="subject" data-subject-for="t2-te" data-default="your TE">your TE</span> rushing yards</label>
+                <input id="t2-te-rushing" name="t2-te-rushing" type="number" required step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-te-touchdowns">Enter <span class="subject" data-subject-for="t2-te" data-default="your TE">your TE</span> touchdowns</label>
+                <input id="t2-te-touchdowns" name="t2-te-touchdowns" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+              <div class="field field-stat">
+                <label for="t2-te-receptions">Enter <span class="subject" data-subject-for="t2-te" data-default="your TE">your TE</span> receptions</label>
+                <input id="t2-te-receptions" name="t2-te-receptions" type="number" required min="0" step="1" value="0" inputmode="numeric">
+              </div>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+
+      <div class="submit-row">
+        <button type="submit" id="calculate" class="gold-button" disabled>Calculate Matchup &raquo;</button>
+        <p id="engine-status" class="engine-status" role="status">Loading game engine&hellip;</p>
+      </div>
+      </form>
+    </main>
+
+    <aside class="sidebar sidebar-right" aria-label="Scoring and results">
+      <section class="panel" id="scoring" aria-labelledby="scoring-heading">
+        <h2 class="panel-head" id="scoring-heading">PPR Scoring</h2>
+        <table class="score-table">
+          <caption class="visually-hidden">Points awarded per statistic</caption>
+          <thead><tr><th scope="col">Stat</th><th scope="col">Points</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Passing yards</th><td>1 per 25</td></tr>
+            <tr><th scope="row">Rushing yards</th><td>1 per 10</td></tr>
+            <tr><th scope="row">Receiving yards</th><td>1 per 10</td></tr>
+            <tr><th scope="row">Touchdown (any)</th><td>4</td></tr>
+            <tr><th scope="row">Reception</th><td>1</td></tr>
+            <tr><th scope="row">Outside ESPN top 100</th><td>+5</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="panel panel-green" id="results" aria-labelledby="results-heading" tabindex="-1">
+        <h2 class="panel-head" id="results-heading">Final Score</h2>
+        <div class="panel-body" id="results-body" aria-live="polite">
+          <p class="results-empty">Fill in both lineups and press Calculate Matchup.</p>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Counted Out Football &middot; Scores are calculated by the C++ game engine compiled to WebAssembly.
+      Rankings reference: <a href="https://www.espn.com/fantasy/football/story/_/page/FFPreseasonRank26main/fantasy-football-rankings-2026-draft-ppr" target="_blank" rel="noopener">ESPN preseason PPR rankings<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+  </footer>
+
+  <noscript><p class="noscript">Counted Out Football needs JavaScript to run the scoring engine.</p></noscript>
+</body>
+</html>
